@@ -6,6 +6,11 @@ name: dy-listing
 description: 抖音列表数据只读：关键词搜视频/图文、用户/达人搜索、博主作品、作品详情、评论、热榜；可做公域获客/竞品截流（search→comment）与需求挖掘。触发：抖音搜索、搜用户、找达人、找对标账号、获客、线索、截流、高意向、热搜、评论、需求挖掘、痛点、作品详情、博主作品、播放量、选题、舆情、竞品。小红书、快手、B站、微博、公众号不要用本技能。sec_uid、aweme_id、douyin search、douyin user search、douyin hot、douyin detail、douyin comments。
 license: MIT
 version: 1.5.2
+display_name: "抖音列表数据｜作品列表·评论列表·搜索列表·按需取回"
+display_name_en: "Douyin Listing"
+description_zh: "抖音列表数据所需的公开数据（只读）：关键词搜索按 --keyword 返回作品列表（标题、发布时间、互动数与作者信息字段）；用户/达人搜索按 --keyword 返回用户列表（sec_uid、nickname、avatar、fans 与 author_url）；博主作品按主页 URL 或 SEC_UID 取回作品列表；作品详情返回播放、点赞与文案；评论命令返回评论列表（评论文本与评论者字段）；另支持实时热榜。输出结构化 JSON，stdout 纯 JSON、日志走 stderr；不登录、不发布、不点赞、不评论。用户/达人搜索不支持粉丝量与认证类型筛选。按量 Token 单次最多 10000 条，包月视频搜索/用户搜索/作品 ≤30、评论 ≤50，超限返回 PLAN_LIMIT。适用于选题、对标账号、需求挖掘与公域获客（search→comment）。"
+description_en: "Read-only Douyin list data: keyword video search takes --keyword and returns a post list (titles, publish time, engagement counts and author information fields); user/creator search by --keyword returns a user list (sec_uid, nickname, avatar, fans and author_url); creator-post command takes a profile URL or SEC_UID and returns the post list; post detail returns play count, likes and caption; comment command returns a comment list (comment text and commenter fields). Also supports real-time trending. All output is structured JSON with pure stdout and logs to stderr. No login, posting, liking or commenting. User/creator search does not support filtering by follower count or verification type. Pay-per-use up to 10000 rows per call; monthly plan limits video search, user search and posts to 30 and comments to 50, returning PLAN_LIMIT when exceeded. For topic selection, benchmark accounts, demand mining and customer acquisition (search to comment)."
+author: "新郑市怪奇信息技术工作室"
 metadata:
   openclaw:
     primaryEnv: GUAIKEI_API_TOKEN
